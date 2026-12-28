@@ -16,9 +16,9 @@ jobs:
     - name: Deploy via SSH
       uses: appleboy/ssh-action@v1.0.3
       with:
-        host: ${{ variables.EC2_HOST }}
-        username: ${{ variables.EC2_USERNAME}}
-        key : ${{ variables.EC2_SSH_KEY}}
+        host: ${{ vars.EC2_HOST }}
+        username: ${{ vars.EC2_USERNAME}}
+        key : ${{ vars.EC2_SSH_KEY}}
         script: |
           cd /home/ubuntu/nodejs-app-deploy-github-actions
           git pull
